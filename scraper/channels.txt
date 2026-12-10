@@ -1,0 +1,9 @@
+# هر خط، یوزرنیم یک کانال بدون @
+MTProtoProxies
+mtprotoproxy
+ProxyMTProto
+mtproto_proxy_free
+ProxyMTProtoFree
+MTProtoProxy_ir
+IranMTProto
+proxymtproto
